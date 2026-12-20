@@ -33,7 +33,7 @@ Le login doit contenir 3 à 16 caractères (minuscules et chiffres).
 
 ## Prérequis
 
-Ubuntu (testé sur Ubuntu 24.04), droits `sudo` et les paquets suivants :
+Ubuntu (testé sur Ubuntu 26.04), droits `sudo` et les paquets suivants :
 
 ```bash
 sudo apt update
