@@ -31,7 +31,7 @@ ybenali;Benali;Youssef;gi1
 
 Le login doit contenir 3 à 16 caractères (minuscules et chiffres).
 
-## Prérequis
+## Prérequis:
 
 Ubuntu (testé sur Ubuntu 26.04), droits `sudo` et les paquets suivants :
 
